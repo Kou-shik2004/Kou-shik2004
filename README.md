@@ -101,4 +101,10 @@
   <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/repos-light.svg" width="400" alt="Top repos">
 </picture>
 </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/about-light.svg" width="400" alt="About">
+</picture>
+</p>
 <!-- cool-readme:end -->
