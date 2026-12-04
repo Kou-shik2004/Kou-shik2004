@@ -78,3 +78,27 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Kou-shik2004&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
+
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/Kou-shik2004/Kou-shik2004/cards/repos-light.svg" width="400" alt="Top repos">
+</picture>
+</p>
+<!-- cool-readme:end -->
