@@ -2,8 +2,9 @@ show: [summary, languages, weekly, repos]
 
 count:
   private: true    # counts your private repo work in the numbers (needs the token's read:user scope)
-  orgs: true
+  orgs: false
 
 look:
-  style: classic   # native GitHub look: GitHub's fonts, colours and icons, transparent, follows the viewer's theme
+  style: oled   # native GitHub look: GitHub's fonts, colours and icons, transparent, follows the viewer's theme
   color: github
+  background: 0d1117
